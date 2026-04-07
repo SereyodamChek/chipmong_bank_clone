@@ -156,4 +156,4 @@ flutter run -d linux       # Linux Desktop
 ---
 
 ⭐ *Academic project built with dedication, clean code, and modern Flutter practices.* 🏦💙
-```
+
