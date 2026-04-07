@@ -149,7 +149,6 @@ flutter run -d linux       # Linux Desktop
 **SereyodamChek (Dom)**  
 * GitHub: [https://github.com/SereyodamChek](https://github.com/SereyodamChek)  
 * Email: [sereyodamc011@gmail.com](mailto:sereyodamc011@gmail.com)  
-* 🎓 University/Student ID: `[Your ID/Program]` *(optional for submission)*
 
 🐛 [Report an Issue](https://github.com/SereyodamChek/chipmong_bank_clone/issues)  
 
